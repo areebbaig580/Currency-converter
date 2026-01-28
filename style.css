@@ -1,0 +1,111 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    max-width: 100%;
+}
+
+body {
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #c9c0f2;
+}
+
+.container {
+    height: 80vh;
+    width: 30vw;
+    background-color: #ffffffb7;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.heading {
+    padding: 1rem;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #39395E;
+}
+
+.box {
+    height: 120px;
+    width: 90%;
+    background-color: #ffff;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 2rem;
+    border-radius: 6px;
+    overflow: hidden;
+
+}
+
+.country-details {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.country-flag img {
+    height: 30px;
+    margin-left: 1rem;
+}
+
+.dropdown {
+    height: auto;
+    border: none;
+    outline: none;
+    color: #39395E;
+    margin-right: 1rem;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.msg-box {
+    height: 80px;
+    width: 100%;
+    padding: 0.5rem;
+    font-size: 2rem;
+    color: #8A75E6;
+    border: none;
+    outline: none;
+}
+.msg{
+    height: 60px;
+}
+
+
+.panel {
+    height: 80px;
+    display: flex;
+    align-items: center;
+    
+}
+
+.symbol {
+    margin-left: 1.5rem;
+    color: #8A75E6;
+}
+
+.btn {
+    height: auto;
+    margin-top: 2rem;
+    padding: 0.6rem;
+    border-radius: 6px;
+    width: 140px;
+    color: #39395E;
+    background-color: #ffff;
+    text-align: center;
+}
+
+.btn:hover {
+    color: #ffff;
+    transition: all 0.4s ease;
+    transform: translateY(-2px);
+    background-color: #8A75E6;
+    
+}
